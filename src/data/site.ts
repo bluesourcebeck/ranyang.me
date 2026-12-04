@@ -1,9 +1,8 @@
-import tapgo from '../assets/work/tapgo-1-store.jpg';
 import again from '../assets/work/again-1-grounds.jpg';
 
 export const site = {
   "name": "Ran Yang",
-  "intro": "I live in San Francisco and mainly work on Paso, a founder's partner for teams building toward product/market fit. Before that I cofounded Tap Go, a cold brew coffee brand in Shanghai, and A'GAIN, which made home goods from spent coffee grounds. I grew up in Tianjin, trained as an ecologist and previously studied at Penn.",
+  "intro": "I live in San Francisco and mainly work on Paso, a founder's partner for teams building toward product/market fit. Before that I cofounded A'GAIN in Shanghai, which made home goods from spent coffee grounds. I grew up in Tianjin, trained as an ecologist and previously studied at Penn.",
   "emailBefore": "You can reach me at ",
   "email": "ranyang@alumni.upenn.edu",
   "description": "Ran Yang lives in San Francisco and mainly works on Paso. Notes on what he thinks about: timing, markets, craft and ecology.",
@@ -19,15 +18,11 @@ export const thinking = [
   },
   {
     "topic": "Markets",
-    "text": "In my earlier companies, my idea of a product was missing the market. How often does a founder need to meet customers before the product starts to change?"
+    "text": "At A'GAIN, my idea of a product was missing the market. How often does a founder need to meet customers before the product starts to change?"
   },
   {
     "topic": "Craft",
     "text": "What makes an object both functional and tasteful? When does taste help a young company, and when does it get in the way?"
-  },
-  {
-    "topic": "Workflows",
-    "text": "Cold brew reaches a customer through a supply chain, a store and a delivery. Tap Go taught me how much of a business sits in that sequence. How does a founder learn a complex workflow without first working inside it?"
   },
   {
     "topic": "Investors",
@@ -45,13 +40,8 @@ export const thinking = [
 
 export const work = [
   {
-    date: '2025 to now', name: 'Paso', role: 'Founder',
+    date: '2023 to now', name: 'Paso', role: 'Founder',
     description: "",
-  },
-  {
-    date: '2023 to 2025', name: 'Tap Go', role: 'Cofounder',
-    description: 'I designed the brand, its design system and the first 2 stores. The chain grew to 6.',
-    image: tapgo, alt: 'Tap Go store interior in Shanghai', caption: 'Tap Go, first store, Shanghai',
   },
   {
     date: '2021 to 2023', name: "A'GAIN", role: 'Cofounder',
