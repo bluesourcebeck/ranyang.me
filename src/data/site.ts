@@ -54,6 +54,6 @@ export const work = [
   },
   {
     date: '2013 to 2014', name: 'Penn', role: 'Graduate fieldwork',
-    description: "Field studies in Dhaka, Bangladesh, on migration, climate, shelter and public health, and in Harare, Zimbabwe, on a master plan for the 237,000-acre municipal area. I practiced landscape architecture in the US before 2017.",
+    description: "Field studies in Dhaka, Bangladesh, on migration, climate, shelter and public health, and in Harare, Zimbabwe, on a master plan for a municipal area of about 237,000 acres. I practiced landscape architecture in the US before 2017.",
   },
 ];
