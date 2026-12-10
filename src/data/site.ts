@@ -2,7 +2,7 @@ import again from '../assets/work/again-1-grounds.jpg';
 
 export const site = {
   "name": "Ran Yang",
-  "intro": "I live in San Francisco and mainly work on Paso, a founder's partner for teams building toward product/market fit. Before that I cofounded A'GAIN in Shanghai, which made home goods from spent coffee grounds. I grew up in Tianjin, trained as an ecologist and previously studied at Penn.",
+  "intro": "I live in San Francisco and founded Paso, which shows early-stage companies where they stand and when to make their next move. I built the product and its go-to-market. Before that I co-founded A'GAIN in Shanghai and led growth at Studio Alpha, an education company. I grew up in Tianjin, trained as an ecologist and studied at Penn.",
   "emailBefore": "You can reach me at ",
   "email": "ranyang@alumni.upenn.edu",
   "description": "Ran Yang lives in San Francisco and mainly works on Paso. Notes on what he thinks about: timing, markets, craft and ecology.",
