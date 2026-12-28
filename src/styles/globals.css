@@ -85,7 +85,7 @@ nav a:hover { color: var(--paper-ink); text-decoration-color: var(--paper-ink); 
 .work-role { font: italic 400 16px/26px var(--serif); color: var(--paper-ink-secondary); }
 .work-content > p { margin-top: 8px; }
 figure { margin-top: 24px; }
-figure img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
 figcaption { margin-top: 8px; font: 400 12px/20px var(--mono); color: var(--paper-ink-secondary); }
 footer { padding-bottom: 48px; font: 400 12px/20px var(--mono); letter-spacing: 1.5px; text-transform: uppercase; color: var(--paper-ink-secondary); }
 .title-block { display: grid; grid-template-columns: repeat(3, 1fr); }
