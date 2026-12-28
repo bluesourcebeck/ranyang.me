@@ -7,5 +7,7 @@ export const URLS = {
   discussion: '#discussion',
   work: '#work',
   writing: '#writing',
+  videos: '#videos',
+  youtube: 'https://www.youtube.com/@ranpaso',
   subscribeSection: '#subscribe',
 };

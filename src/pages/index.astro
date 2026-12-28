@@ -1,11 +1,12 @@
 ---
 import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
-import { site, thinking, work, writing } from '../data/site';
+import { site, thinking, work, writing, videos } from '../data/site';
 import { URLS } from '../config';
 const navigation = [
   { label: 'Work', href: URLS.work },
   { label: 'Writing', href: URLS.writing },
+  { label: 'Videos', href: URLS.videos },
 ];
 const revised = new Date().toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'America/Los_Angeles' }).toUpperCase();
 ---
@@ -68,6 +69,20 @@ const revised = new Date().toLocaleDateString('en-US', { month: 'short', year: '
         </ul>
         <p>{site.writingEmail}</p>
         <a class="button button-filled" href={URLS.subscribe}>Subscribe</a>
+      </div>
+    </section>
+    <section id="videos" class="section-grid">
+      <h2 class="section-label">Videos</h2>
+      <div class="section-body">
+        <p>{site.videosBefore}<a href={URLS.youtube}>YouTube</a>{site.videosAfter}</p>
+        <ul class="writing-list">
+          {videos.map((entry) => (
+            <li>
+              <a href={entry.href}>{entry.title}</a>
+              <span class="writing-meta">{entry.platform}, {entry.date}</span>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   </main>

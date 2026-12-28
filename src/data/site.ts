@@ -7,7 +7,9 @@ export const site = {
   "email": "ranyang@alumni.upenn.edu",
   "description": "Ran Yang lives in San Francisco and mainly works on Paso. Notes on what he thinks about: timing, markets, craft and ecology.",
   "writingBefore": "I write essays in English on ",
-  "writingAfter": ". In Chinese I have made short videos since June 2025 on WeChat Channels, RedNote and Douyin, where about 78,000 people follow them.",
+  "writingAfter": ".",
+  "videosBefore": "I make videos in English on ",
+  "videosAfter": ". In Chinese I have made short videos since June 2025 on WeChat Channels, RedNote and Douyin, where about 78,000 people follow them.",
   "writingEmail": "New essays arrive by email."
 };
 
@@ -60,10 +62,13 @@ export const work = [
 
 // Index only: every piece lives on the platform it links to. Newest first.
 export const writing = [
-  { title: 'Big companies build everything. Where does a small company get in?', platform: 'YouTube', date: 'Nov 2026', href: 'https://youtu.be/6l_4XxkiE-U' },
-  { title: 'The 3 questions in every diligence checklist have stopped separating anything', platform: 'YouTube', date: 'Sep 2026', href: 'https://youtu.be/QsAVSVsFaZE' },
-  { title: 'The IPO changes what happens to your startup', platform: 'YouTube', date: 'Aug 2026', href: 'https://www.youtube.com/shorts/iwR3Tw2JW_k' },
   { title: 'The Bottleneck Moved', platform: 'Substack', date: 'Jul 2026', href: 'https://bypaso.substack.com/p/bottleneck' },
   { title: 'The YC Mirror', platform: 'Substack', date: 'Apr 2026', href: 'https://bypaso.substack.com/p/yc' },
   { title: 'How to Price When You Have No Leverage', platform: 'Substack', date: 'Mar 2026', href: 'https://bypaso.substack.com/p/price' },
+];
+
+export const videos = [
+  { title: 'Big companies build everything. Where does a small company get in?', platform: 'YouTube', date: 'Nov 2026', href: 'https://youtu.be/6l_4XxkiE-U' },
+  { title: 'The 3 questions in every diligence checklist have stopped separating anything', platform: 'YouTube', date: 'Sep 2026', href: 'https://youtu.be/QsAVSVsFaZE' },
+  { title: 'The IPO changes what happens to your startup', platform: 'YouTube', date: 'Aug 2026', href: 'https://www.youtube.com/shorts/iwR3Tw2JW_k' },
 ];
