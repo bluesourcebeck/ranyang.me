@@ -1,4 +1,4 @@
-import again from '../assets/work/again-1-grounds.jpg';
+import again from '../assets/work/again-3-hand.jpg';
 
 export const site = {
   "name": "Ran Yang",
@@ -48,7 +48,7 @@ export const work = [
   {
     date: '2021 to 2023', name: "A'GAIN", role: 'Cofounder',
     description: 'I defined the product and the brand, and we tested demand with a presale to luxury and EV brands.',
-    image: again, alt: "A'GAIN candle set in spent coffee grounds", caption: "A'GAIN, candle in spent coffee grounds",
+    image: again, alt: "Hands holding an A'GAIN candle over spent coffee grounds", caption: "A'GAIN, candle in spent coffee grounds",
   },
   {
     date: '2016 to 2022', name: 'Studio Alpha', role: 'Head of Growth and Academic Programs',
