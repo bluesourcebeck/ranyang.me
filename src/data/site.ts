@@ -40,7 +40,7 @@ export const thinking = [
 
 export const work = [
   {
-    date: '2023 to now', name: 'Paso', role: 'Founder',
+    date: '2024 to now', name: 'Paso', role: 'Founder',
     description: "",
   },
   {
@@ -56,4 +56,14 @@ export const work = [
     date: '2013 to 2014', name: 'Penn', role: 'Graduate fieldwork',
     description: "Field studies in Dhaka, Bangladesh, on migration, climate, shelter and public health, and in Harare, Zimbabwe, on a master plan for a municipal area of about 237,000 acres. I practiced landscape architecture in the US before 2017.",
   },
+];
+
+// Index only: every piece lives on the platform it links to. Newest first.
+export const writing = [
+  { title: 'Big companies build everything. Where does a small company get in?', platform: 'YouTube', date: 'Nov 2026', href: 'https://youtu.be/6l_4XxkiE-U' },
+  { title: 'The 3 questions in every diligence checklist have stopped separating anything', platform: 'YouTube', date: 'Sep 2026', href: 'https://youtu.be/QsAVSVsFaZE' },
+  { title: 'The IPO changes what happens to your startup', platform: 'YouTube', date: 'Aug 2026', href: 'https://www.youtube.com/shorts/iwR3Tw2JW_k' },
+  { title: 'The Bottleneck Moved', platform: 'Substack', date: 'Jul 2026', href: 'https://bypaso.substack.com/p/bottleneck' },
+  { title: 'The YC Mirror', platform: 'Substack', date: 'Apr 2026', href: 'https://bypaso.substack.com/p/yc' },
+  { title: 'How to Price When You Have No Leverage', platform: 'Substack', date: 'Mar 2026', href: 'https://bypaso.substack.com/p/price' },
 ];

@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
-import { site, thinking, work } from '../data/site';
+import { site, thinking, work, writing } from '../data/site';
 import { URLS } from '../config';
 const navigation = [
   { label: 'Work', href: URLS.work },
@@ -58,6 +58,14 @@ const revised = new Date().toLocaleDateString('en-US', { month: 'short', year: '
       <h2 class="section-label">Writing</h2>
       <div class="section-body writing-body">
         <p>{site.writingBefore}<a href={URLS.substack}>Substack</a>{site.writingAfter}</p>
+        <ul class="writing-list">
+          {writing.map((entry) => (
+            <li>
+              <a href={entry.href}>{entry.title}</a>
+              <span class="writing-meta">{entry.platform}, {entry.date}</span>
+            </li>
+          ))}
+        </ul>
         <p>{site.writingEmail}</p>
         <a class="button button-filled" href={URLS.subscribe}>Subscribe</a>
       </div>
