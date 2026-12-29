@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import { site, thinking, work, writing, videos } from '../data/site';
 import { URLS } from '../config';
+import Revised from '../components/Revised.astro';
 const navigation = [
   { label: 'Work', href: URLS.work },
   { label: 'Writing', href: URLS.writing },
@@ -28,7 +29,7 @@ const revised = new Date().toLocaleDateString('en-US', { month: 'short', year: '
         {thinking.map((entry) => (
           <div class="thinking-entry">
             <h3 class="section-label">{entry.topic}</h3>
-            <p>{entry.text}</p>
+            {'revised' in entry && entry.revised ? <Revised text={entry.text} {...entry.revised} /> : <p>{entry.text}</p>}
           </div>
         ))}
       </div>
