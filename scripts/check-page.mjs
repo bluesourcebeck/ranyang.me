@@ -26,7 +26,10 @@ for (const match of html.matchAll(/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+)
 }
 for (const promo of ['Reserve a seat', 'Dec 2', 'traction/open-discussion', 'Sign up']) if (html.includes(promo)) fail(`Promotional text on the page: ${promo}`);
 if (!existsSync('public/CNAME') || !existsSync('dist/CNAME')) fail('CNAME is missing');
-if (/<script\b/i.test(html)) fail('dist/index.html contains a script tag');
+const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
+if (scripts.length !== 1 || scripts[0][1].trim() || !scripts[0][2].includes("getElementById('revised')")) fail('Only the inline script of the revised sentence is allowed');
+if (/\b(?:fetch|XMLHttpRequest|sendBeacon|import|cookie|localStorage|https?:)\b/i.test(scripts[0][2])) fail('The inline script must not load, send or store anything');
+if (!text.includes('What lets a group make a decision its members could not reach alone?')) fail('The revised sentence does not read as one sentence');
 for (const match of html.matchAll(/\b(?:src|srcset)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi)) {
   if (/(?:https?:)?\/\//i.test(decode(match[1] ?? match[2] ?? match[3]))) fail('An image or resource source is external');
 }
@@ -45,4 +48,4 @@ for (const { path, css } of styles) {
     if (/\b(?:bold|bolder|lighter|[1-9]00)\b/.test(prefix.replace(/\b(?:400|500)\b/g, ''))) fail(`Disallowed font shorthand weight in ${path}`);
   }
 }
-console.log('PASS: V5 required/absent copy, digits, captions, dash/emoji/AI/exclamation checks, hrefs, CNAME, no scripts, local sources/CSS, and font weights 400/500/normal');
+console.log('PASS: V5 required/absent copy, digits, captions, dash/emoji/AI/exclamation checks, hrefs, CNAME, one inline script, local sources/CSS, and font weights 400/500/normal');

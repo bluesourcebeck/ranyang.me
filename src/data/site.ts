@@ -32,7 +32,8 @@ export const thinking = [
   },
   {
     "topic": "Group decisions",
-    "text": "What lets a group reach a decision its members could not reach alone? I gave lectures for 200 to 300 people at Studio Alpha."
+    "text": "What lets a group make a decision its members could not reach alone? I gave lectures for 200 to 300 people at Studio Alpha.",
+    "revised": { "was": "reach", "now": "make" }
   },
   {
     "topic": "Ecology",
